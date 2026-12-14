@@ -11,7 +11,7 @@ An interactive **Power BI** dashboard exploring how social media usage affects s
 ![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
-![Executive Overview](1.Executive_Overview.png)
+![Executive Overview](Executive_Overview.png)
 
 </div>
 
