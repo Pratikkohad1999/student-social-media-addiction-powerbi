@@ -14,24 +14,8 @@
 
 ![Executive Overview](images/1_Executive_Overview.png)
 ---
-📌 Table of Contents
-Project Overview
-Business Problem & Objectives
-Dataset
-Tools & Skills Used
-Data Preparation & Modeling
-Dashboard Pages
-Key Metrics (KPIs)
-What I Found (Key Insights)
-Recommendations
-Limitations
-Future Improvements
-Repository Structure
-How to Use
-Author
-
-
-## 📑 Table of Contents
+ 
+## 📌📑 Table of Contents
 
 1.  [Project Overview](#-project-overview)
 2.  [Business Problem & Objectives](#-business-problem-&-Objectives)
