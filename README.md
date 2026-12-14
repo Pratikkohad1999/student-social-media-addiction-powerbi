@@ -5,6 +5,13 @@
 
 > **"Less Scrolling, More Living."**
 > An interactive Power BI dashboard that explores how social media usage relates to students' sleep, mental health, academic performance and personal relationships.
+>
+</div>
+
+---
+
+## 📸 Dashboard Preview
+
 ![Executive Overview](images/1_Executive_Overview.png)
 ---
 📌 Table of Contents
