@@ -109,34 +109,34 @@ The report has **7 pages** with KPI cards, slicers, navigation buttons and an in
 ### 1️⃣ Executive Overview
 High-level KPIs, addiction score by academic level, average usage by age and gender split.
 
-![Executive Overview](images/1_Executive_Overview.png)
+![Executive Overview](Executive_Overview.png)
 
 ### 2️⃣ Mental Health & Lifestyle
 Country vs health band table, **addiction vs mental health scatter plot** and **average sleep by age**.
 
-![Mental Health & Lifestyle](images/2__Mental_Health_And_Lifestyle.png)
+![Mental Health & Lifestyle](Mental_Health_And_Lifestyle.png)
 
 ### 3️⃣ Academic Impact
 Usage by academic level and academic impact (Yes/No) by platform, filtered with an age slicer.
 
-![Academic Impact](images/3__Academic_Impact.png)
+![Academic Impact](Academic_Impact.png)
 
 ### 4️⃣ Relationships & Conflicts
 Conflict level by relationship status, relationship distribution and a student-wise addiction table with Country and Academic Level slicers.
 
-![Relationships and Conflicts](images/4__Relationship_and_conflicts.png)
+![Relationships and Conflicts](Relationship_and_conflicts.png)
 
 ### 5️⃣ Interactive Story View
 Navigation buttons switch between a **Gender view** and an **Academic Level view** of usage hours and most-used platform.
 
 | 👫 Gender View | 🎓 Academic Level View |
 |---|---|
-| ![Gender View](images/5__Interactive_Story_View__gender_.png) | ![Academic Level View](images/5_Interactive_Story_View__Academic_.png) |
+| ![Gender View](Interactive_Story_View_(gender).png) | ![Academic Level View](Interactive_Story_View_(Academic).png) |
 
 ### 6️⃣ Student Profile
 Detailed student demographics table with summary KPI cards.
 
-![Student Profile](images/6_Student_Profile.png)
+![Student Profile](Student_Profile.png)
 
 ---
 
