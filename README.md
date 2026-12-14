@@ -314,7 +314,7 @@ student-social-media-addiction-powerbi/
 
 ## 👤 Author
 
-**Pratik Kohad**
+**Praatik Kohadd**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Pratikkohad1999-181717?style=for-the-badge&logo=github)](https://github.com/Pratikkohad1999)
 
