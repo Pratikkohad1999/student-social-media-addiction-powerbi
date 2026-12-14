@@ -29,6 +29,24 @@ Future Improvements
 Repository Structure
 How to Use
 Author
+
+
+## 📑 Table of Contents
+
+1.  [Project Overview](#-project-overview)
+2.  [Business Problem & Objectives](#-business-problem-&-Objectives)
+3.  [Dataset](#-Dataset)
+4.  [Tools & Skills Used](#-Tools-&-Skills-Used)
+5.  [Dashboard Pages](#-Dashboard-Pages)
+6.  [Key Metrics (KPIs)](#-Key-Metrics-(KPIs))
+7.  [What-I-Found-(Key-Insights)](#-What-I-Found-(Key-Insights))
+8.  [Recommendations](#-Recommendations)
+9.  [Limitations](#-Limitations)
+10. [Future Improvements](#-Future-Improvements)
+11. [Repository Structure](#-repository-structure)
+12. [How to Use This Project](#-how-to-use-this-project)
+13. [Author](#-author)
+
 ---
 📖 Project Overview
 Social media is a core part of student life, but heavy use is often linked to poor sleep, lower wellbeing and weaker academic outcomes. This project analyses survey-style data of 705 students from 110 countries (ages 18–24) to understand who is most affected, on which platforms, and what the warning signs look like.
