@@ -319,7 +319,5 @@ student-social-media-addiction-powerbi/
 [![GitHub](https://img.shields.io/badge/GitHub-Pratikkohad1999-181717?style=for-the-badge&logo=github)](https://github.com/Pratikkohad1999)
 
 <div align="center">
-
-⭐ **If you found this project useful, please give it a star!** ⭐
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=footer&text=Thanks%20for%20visiting!%20⭐%20Star%20my%20repos%20if%20you%20find%20them%20useful&fontSize=16&fontColor=aad4f5&fontAlignY=65&animation=twinkling"/>
 </div>
